@@ -14,16 +14,16 @@ Leadership needed clear visibility into user acquisition across India and UAE, c
 ## Dashboard Preview
 
 ### Page 1: Overview
-![Page 1 Overview]
+![Page 1 Overview](Page1.png)
 
-### Page 2: Influencer & Acquisition Decisiom
-![Page 2 Influencer ROI]
+### Page 2: Influencer & Acquisition Decision
+![Page 2 Influencer ROI](Page2.png)
 
 ### Page 3: Trials & Revenue
-![Page 3 Trial Funnel]
+![Page 3 Trial Funnel](Page3.png)
 
 ### Page 4: Bottleneck Conclusion
-
+![Page 4 Conclusion](Page4.png)
 ### Data Model (Star Schema)
 ![Data Model]
 
@@ -61,7 +61,7 @@ RETURN CALCULATE([Total Users],
 
 | Table | Column | Description |
 |---|---|---|
-| `Dim_Users` | `User_ID` | Anonymized unique user identifier (`USR_10010` – `USR_12658`) |
+| `Dim_Users` | `User_ID` | Anonymized unique user identifier (`USR_10001` – `USR_12658`) |
 | `Dim_Users` | `Signup_Date` | Account creation date (Jul 1, 2026 – Dec 12, 2026) |
 | `Dim_Users` | `Country` | Standardized user geography (`India` or `UAE`) |
 | `Dim_Users` | `Channel` | Specific acquisition source (`Direct Website`, `Organic Referral`, or influencer name) |
@@ -77,7 +77,7 @@ RETURN CALCULATE([Total Users],
 ### Key Metric Definitions
 - **Overall Paid Conversion %:** `Paid Users / Total Users` (`452 / 2,658 = 17.0%`).
 - **Trial-to-Paid Conversion % (All Trials):** `Converted From Trial / Total Trial Users` (`322 / 1,150 = 28.0%`).
-- **Trial-to-Paid Conversion % (Completed Trials):** `Converted From Trial / Trial Ended Users` (`322 / 1,072 = 30.0%`), excluding users still inside an active 14-day trial.
+- **Trial-to-Paid Conversion % (Completed Trials):** `Converted From Trial / Trial Ended Users` (`322 / 1,072 = 30.0%`), excluding users still inside an active 28-day trial.
 - **Expiring Trials:** Users with `Active_Trial` status whose `Trial_End` falls within December 2026 (`78 users`).
 
 ---
@@ -108,6 +108,6 @@ RETURN CALCULATE([Total Users],
 ---
 
 ## How to View This Project
-1. Download `SaaS_Subscription_Funnel_Analytics.pbix` from this repository.
+1. Download `SaaS-Subscription-Funnel-Analytics.pbix` from this repository.
 2. Open the file in **Microsoft Power BI Desktop** (Windows) to explore all 3 interactive pages, slicers, and DAX measures.
 
