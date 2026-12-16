@@ -24,8 +24,7 @@ Leadership needed clear visibility into user acquisition across India and UAE, c
 
 ### Page 4: Bottleneck Conclusion
 ![Page 4 Conclusion](Page4.png)
-### Data Model (Star Schema)
-![Data Model]
+
 
 ---
 
